@@ -1,0 +1,22 @@
+# ============================================================
+#  SISTEMA DE GESTIÓN DE PANELES SOLARES — GRANJA FOTOVOLTAICA
+#  Dependencias del proyecto
+#
+#  Este proyecto usa ÚNICAMENTE la librería estándar de Python.
+#  tkinter viene incluido con Python 3.x.
+#
+#  Si usas Linux/Ubuntu y tkinter no está instalado, ejecuta:
+#    sudo apt install python3-tk
+#
+#  Si usas Windows o macOS, tkinter ya viene incluido con
+#  el instalador oficial de Python (python.org).
+# ============================================================
+
+# Sin dependencias externas — solo librería estándar de Python 3.10+
+# tkinter  → incluido en Python (no requiere pip)
+# dataclasses → incluido desde Python 3.7
+# enum     → incluido desde Python 3.4
+# datetime → incluido en librería estándar
+# random   → incluido en librería estándar
+# math     → incluido en librería estándar
+# typing   → incluido desde Python 3.5
